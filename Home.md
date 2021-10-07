@@ -15,6 +15,10 @@
 
 * [Product Backlog](https://github.com/CMPUT301F21T40/Routines/projects/1) 
 
+* [User Interface Mockups and Storyboard Sequences](www.google.ca)
+
+* [Object-Oriented Analysis](www.google.ca)
+
 ## Project Part 3 Deliverables
 * [Project Part 3 -- Half-Way Checkpoint (Outline)](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Part-3----Half-Way-Checkpoint-(Outline))
 ## Project Part 4 Deliverables
