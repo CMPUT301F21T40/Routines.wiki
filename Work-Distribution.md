@@ -1,4 +1,5 @@
 ## Part 2
+* [Part 2 Work Distribution](https://github.com/CMPUT301F21T40/Routines/wiki/Part-2-Work-Distribution)
 
 ## Part 3 
 
