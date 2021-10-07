@@ -9,7 +9,8 @@
 > Isaiah Paterson: ipaterso 
 
 * [Project Problem Description](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Problem-Description)
-* [Weekly Meetings](https://github.com/CMPUT301F21T40/Routines/wiki/Weekly-Meetings)
+* [Weekly Meetings](https://github.com/CMPUT301F21T40/Routines/wiki/Weekly-Meetings) 
+* [Work Distribution](https://github.com/CMPUT301F21T40/Routines/wiki/Work-Distribution)
 
 ## Project Part 2 Deliverables
 * [Project Part 2 -- Preparation (Outline)](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Part-2----Preparation-(Outline)) 
