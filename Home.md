@@ -9,7 +9,7 @@
 > Isaiah Paterson: ipaterso 
 
 ## Project Part 2 Deliverables
-
+[Project Part 2 -- Preparation (Outline)](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Part-2----Preparation-(Outline))
 ## Project Part 3 Deliverables
 
 ## Project Part 4 Deliverables
