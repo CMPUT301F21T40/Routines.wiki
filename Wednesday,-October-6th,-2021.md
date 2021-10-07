@@ -1,6 +1,8 @@
-## Type of meeting: Weekly Mentor Meeting 
+## Type of meeting: 
+Weekly Mentor Meeting 
 
-## Attendees: Everyone
+## Attendees: 
+Everyone
 
 ## General Comments:
 * Look over project part 2 and work with the team to complete it all.
