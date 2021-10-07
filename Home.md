@@ -11,14 +11,14 @@
 [Project Problem Description](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Problem-Description)
 
 ## Project Part 2 Deliverables
-[Project Part 2 -- Preparation (Outline)](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Part-2----Preparation-(Outline)) 
+* [Project Part 2 -- Preparation (Outline)](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Part-2----Preparation-(Outline)) 
 
-[Product Backlog](https://github.com/CMPUT301F21T40/Routines/projects/1) 
+* [Product Backlog](https://github.com/CMPUT301F21T40/Routines/projects/1) 
 
 ## Project Part 3 Deliverables
-[Project Part 3 -- Half-Way Checkpoint (Outline)](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Part-3----Half-Way-Checkpoint-(Outline))
+* [Project Part 3 -- Half-Way Checkpoint (Outline)](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Part-3----Half-Way-Checkpoint-(Outline))
 ## Project Part 4 Deliverables
-[Project Part 4 -- Final Checkpoint (Outline)](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Part-4----Final-Checkpoint-(Outline))
+* [Project Part 4 -- Final Checkpoint (Outline)](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Part-4----Final-Checkpoint-(Outline))
 
 
 
