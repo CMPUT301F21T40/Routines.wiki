@@ -9,8 +9,8 @@
 * Created UI Storyboard 
  
 ## lwaschuk  
-* Created Product Backlog 
-* Created Issue Tracking 
+* Created Product Backlog (Projects/Routines)
+* Created Issue Tracking (Issues) 
 * Created Routines Wiki 
 * Updated Wiki with the completed CRC cards / Mockup 
 * Added the initial codebase (Android Studio project) to the repo
