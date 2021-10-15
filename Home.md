@@ -17,7 +17,7 @@
 
 * [Product Backlog](https://github.com/CMPUT301F21T40/Routines/projects/1) 
 
-* [User Interface Mockups and Storyboard Sequences](www.google.ca)
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F21T40/Routines/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 
 * [Object-Oriented Analysis](https://github.com/CMPUT301F21T40/Routines/wiki/Object-Oriented-Analysis-(CRC-Cards))
 
