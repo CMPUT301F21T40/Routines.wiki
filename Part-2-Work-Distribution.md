@@ -15,6 +15,7 @@
 * Updated Wiki with the completed CRC cards / Mockup 
 * Added the initial codebase (Android Studio project) to the repo
 * Added merge protection for the repo
+* Documented weekly meetings 
  
 ## zezhou  
 * Created UI mockup
