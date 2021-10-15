@@ -2,17 +2,23 @@
 
   
 ## yyang13  
-
+* Created CRC cards 
  
 ## swei3  
-
+* Created UI mockup
+* Created UI Storyboard 
  
 ## lwaschuk  
 * Created Product Backlog 
+* Created Issue Tracking 
 * Created Routines Wiki 
+* Updated Wiki with the completed CRC cards / Mockup 
+* Added the initial codebase (Android Studio project) to the repo
+* Added merge protection for the repo
  
 ## zezhou  
-
+* Created UI mockup
+* Created UI Storyboard 
  
 ## ipaterso 
-
+* Helped where needed
