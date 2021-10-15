@@ -1,11 +1,11 @@
 # Welcome to the Routines wiki!
 
 ## Team Members
-> osinjolu   
-> yyang13   
-> swei3   
+> Temiloluwa Osinjolu: osinjolu   
+> Yi Yang: yyang13   
+> Shanshan Wei: swei3   
 > Lukas Waschuk: lwaschuk   
-> zezhou   
+> Zezhou Xiong: zezhou   
 > Isaiah Paterson: ipaterso 
 
 * [Project Problem Description](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Problem-Description)
