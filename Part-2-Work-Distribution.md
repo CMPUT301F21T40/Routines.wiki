@@ -1,5 +1,5 @@
 ## osinjolu 
-
+* Helped where needed
   
 ## yyang13  
 * Created CRC cards 
@@ -21,4 +21,5 @@
 * Created UI Storyboard 
  
 ## ipaterso 
-* Helped where needed
+* Created CRC cards 
+
