@@ -19,7 +19,7 @@
 
 * [User Interface Mockups and Storyboard Sequences](www.google.ca)
 
-* [Object-Oriented Analysis](www.google.ca)
+* [Object-Oriented Analysis](https://github.com/CMPUT301F21T40/Routines/wiki/Object-Oriented-Analysis-(CRC-Cards))
 
 ## Project Part 3 Deliverables
 * [Project Part 3 -- Half-Way Checkpoint (Outline)](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Part-3----Half-Way-Checkpoint-(Outline))
