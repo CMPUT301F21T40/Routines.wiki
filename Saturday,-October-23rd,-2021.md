@@ -1,3 +1,6 @@
+## Type of meeting 
+* Weekend google meet 
+
 ## Participants
 * Shanshan 
 * Isaiah
