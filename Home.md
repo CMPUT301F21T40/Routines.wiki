@@ -27,6 +27,7 @@
 * [Completed Stories](https://github.com/CMPUT301F21T40/Routines/wiki/Completed-Stories)
 * [UML Diagram](https://github.com/CMPUT301F21T40/Routines/wiki/Object-Oriented-Design-(UML-Diagram))
 * [User Interface Mockups and Storyboard Sequences [UPDATED]](https://github.com/CMPUT301F21T40/Routines/wiki/User-Interface-Mockups-and-Storyboard-Sequences-(Part-3))
+* [Sprint Planning and Reviews](https://github.com/CMPUT301F21T40/Routines/wiki/Sprint-Planning-and-Reviews)
 ## Project Part 4 Deliverables
 * [Project Part 4 -- Final Checkpoint (Outline)](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Part-4----Final-Checkpoint-(Outline))
 
