@@ -25,6 +25,7 @@
 * [Project Part 3 -- Half-Way Checkpoint (Outline)](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Part-3----Half-Way-Checkpoint-(Outline))
 * [Javadoc](https://github.com/CMPUT301F21T40/Routines/wiki/Javadoc)
 * [Completed Stories](https://github.com/CMPUT301F21T40/Routines/wiki/Completed-Stories)
+* [UML Diagram](https://github.com/CMPUT301F21T40/Routines/wiki/Object-Oriented-Design-(UML-Diagram))
 ## Project Part 4 Deliverables
 * [Project Part 4 -- Final Checkpoint (Outline)](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Part-4----Final-Checkpoint-(Outline))
 
