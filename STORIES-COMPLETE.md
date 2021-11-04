@@ -55,12 +55,12 @@ As a doer, I want to delete a habit event of mine.
 
 ## Profile. 
   
- -[x] US 03.01.01. 
+- [x] US 03.01.01. 
 As a doer, I want to be uniquely identifiable in the system.
 
 ## Habit Following and Sharing
 
-- [] US 05.01.01 [updated]. 
+- [ ] US 05.01.01 [updated]. 
 As a doer, I want to ask another doer to follow all their public habits.
 
 - [ ] US 05.02.01 [updated]
