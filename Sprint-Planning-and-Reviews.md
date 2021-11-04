@@ -1,2 +1,27 @@
-Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
+# Week 1
+## Roadblocks
 
+## What did you do last week
+
+## What are you doing for the next week
+
+## How close are we to meeting our print goals
+
+# Week 2
+## Roadblocks
+
+## What did you do last week
+
+## What are you doing for the next week
+
+## How close are we to meeting our print goals
+
+
+# Week 3 
+## Roadblocks
+
+## What did you do last week
+
+## What are you doing for the next week
+
+## How close are we to meeting our print goals
