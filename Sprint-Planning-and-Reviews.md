@@ -58,6 +58,7 @@
 * Intent Testing (Lukas)
 * Unit testing for habit and habitlist (Lukas)
 * Updating UI (Lukas)
+* Updating Wiki
 
 ### How close are we to meeting our sprint goals
 * 90% as of nov 4th 
