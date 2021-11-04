@@ -1,27 +1,63 @@
 # Sprint 1
-## Roadblocks
+### Roadblocks
 * None, this is the beginning week 
-## What did you do last week
+### What did you do last week
 * We finished project park 2 as a group
-## What are you doing for the next week
-
-## How close are we to meeting our print goals
+### What are you doing for the next week
+* US 01.01.01 - Habit Class (Lukas)
+* US 01.02.01 - Habit Frequency (Yi)
+* US 01.03.01 - View Details (Zezhou)
+* US 01.04.01 - Edit Habit (Issiah)
+* US 01.05.01 - Delete Habit (Temi)
+* US US 03.01.01 - Unique User (Shanshan)
+* Adding a welcome screen, signup screen, login screen (Shanshan)
+### How close are we to meeting our sprint goals
+* We met the deadline for part 2
 
 # Sprint 2
-## Roadblocks
+### Roadblocks
+* US 01.05.01 - Delete Habit (Temi)
+* US 01.04.01 - Edit Habit (Issiah)
 
-## What did you do last week
+### What did you do last week
+* US 01.01.01 - Habit Class (Lukas)
+* US 01.02.01 - Habit Frequency (Yi)
+* US 01.03.01 - View Details (Zezhou)
+* US 01.05.01 - Delete Habit (Temi) <in progress>
+* US 01.04.01 - Edit Habit (Issiah) <in progress> 
 
-## What are you doing for the next week
+### What are you doing for the next week
+* US 01.06.01 - Limit user input (Lukas)
+* US 01.07.01 - Todays Habits (Shanshan)
+* US 01.08.01 - List of habits (Lukas)
+* US 02.02.01 - Limit users input (Lukas)
+* US 02.04.01 - View details of habit event (Zezhou)
 
-## How close are we to meeting our print goals
-
+### How close are we to meeting our sprint goals
+* 90%, we have missed the goal on edit habit and delete habit, everything else is done.
 
 # Sprint 3
-## Roadblocks
+### Roadblocks
+* US 01.05.01 - Delete Habit (Temi)
+### What did you do last week
+* US 01.05.01 - Delete Habit (Temi) <in progress>
+* US 01.04.01 - Edit Habit (Issiah)
+* US 01.06.01 - Limit user input (Lukas)
+* US 01.07.01 - Todays Habits (Shanshan)
+* US 01.08.01 - List of habits (Lukas)
+* US 02.02.01 - Limit users input (Lukas)
+* US 02.04.01 - View details of habit event (Zezhou)
 
-## What did you do last week
+### What are you doing for the next week
+* US 01.05.01 - Delete Habit (Temi) <in progress>
+* US 01.08.02 - Manually Reorder habits (Shanshan) 
+* US 02.05.01 - Edit details of habit event (Issiah)
+* US 05.01.01 - Search and be able to follow another user (Zezhou)
+* Updating UML (Yi)
+* Updating StoryBoard (Zezhou)
+* Intent Testing (Lukas)
+* Unit testing for habit and habitlist (Lukas)
+* Updating UI (Lukas)
 
-## What are you doing for the next week
-
-## How close are we to meeting our print goals
+### How close are we to meeting our sprint goals
+* 90% as of nov 4th 
