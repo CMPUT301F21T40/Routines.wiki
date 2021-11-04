@@ -1,4 +1,6 @@
 # Sprint 1
+### Members present
+* Everyone
 ### Roadblocks
 * None, this is the beginning week 
 ### What did you do last week
@@ -15,6 +17,8 @@
 * We met the deadline for part 2
 
 # Sprint 2
+### Members present
+* Everyone
 ### Roadblocks
 * US 01.05.01 - Delete Habit (Temi)
 * US 01.04.01 - Edit Habit (Issiah)
@@ -37,6 +41,8 @@
 * 90%, we have missed the goal on edit habit and delete habit, everything else is done.
 
 # Sprint 3
+### Members present
+* Everyone
 ### Roadblocks
 * US 01.05.01 - Delete Habit (Temi)
 ### What did you do last week
