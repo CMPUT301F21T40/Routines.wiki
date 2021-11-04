@@ -13,6 +13,7 @@
 * [Work Distribution](https://github.com/CMPUT301F21T40/Routines/wiki/Work-Distribution)
 * [Firestore](https://console.firebase.google.com/u/0/project/cmput301f21t40/firestore/data/~2FUsers~2FBBiL1l6ztKgJOO0Oy9gddJFZCIn1~2FHabits)
 * [Color Palette ](https://colorhunt.co/palette/ffc7c7ffe2e2f6f6f68785a2)
+* [Progress](https://github.com/CMPUT301F21T40/Routines/wiki/STORIES-COMPLETE)
 
 ## Project Part 2 Deliverables
 * [Project Part 2 -- Preparation (Outline)](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Part-2----Preparation-(Outline)) 
