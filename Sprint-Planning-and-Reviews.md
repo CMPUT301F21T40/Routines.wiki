@@ -54,7 +54,7 @@
 * US 02.02.01 - Limit users input (Lukas)
 * US 02.04.01 - View details of habit event (Zezhou)
 
-### What are you doing for the next week
+### What are you doing for the next week (this is deadline, everything needs to be done by Friday)
 * US 01.05.01 - Delete Habit (Temi) <in progress>
 * US 01.08.02 - Manually Reorder habits (Shanshan) 
 * US 02.05.01 - Edit details of habit event (Issiah)
