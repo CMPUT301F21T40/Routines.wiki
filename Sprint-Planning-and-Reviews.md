@@ -33,7 +33,7 @@
 * US 01.04.01 - Edit Habit (Issiah) <in progress> 
 
 ### What are you doing for the next week
-* US 01.06.01 - Limit user input (Lukas)
+* US 01.06.01 - Limit user input (Lukas Shanshan)
 * US 01.08.01 - List of habits (Lukas)
 * US 02.02.01 - Limit users input (Lukas)
 * US 02.04.01 - View details of habit event (Zezhou)
@@ -50,7 +50,7 @@
 ### What did you do last week
 * US 01.05.01 - Delete Habit (Temi) <in progress>
 * US 01.04.01 - Edit Habit (Issiah)
-* US 01.06.01 - Limit user input (Shanshan)
+* US 01.06.01 - Limit user input (Lukas Shanshan)
 * US 01.07.01 - Todays Habits (Shanshan)
 * US 01.08.01 - List of habits (Lukas)
 * US 02.02.01 - Limit users input (Lukas)
