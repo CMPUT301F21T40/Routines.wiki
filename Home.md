@@ -32,6 +32,7 @@
 * [Current Progress](https://github.com/CMPUT301F21T40/Routines/wiki/STORIES-COMPLETE)
 * [Product Backlog](https://github.com/CMPUT301F21T40/Routines/projects/1) 
 * [Sprint Planning and Reviews](https://github.com/CMPUT301F21T40/Routines/wiki/Sprint-Planning-and-Reviews)
+* [Work Distribution Part 3](https://github.com/CMPUT301F21T40/Routines/wiki/Part-3)
 ## Project Part 4 Deliverables
 * [Project Part 4 -- Final Checkpoint (Outline)](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Part-4----Final-Checkpoint-(Outline))
 
