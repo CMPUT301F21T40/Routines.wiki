@@ -1,1 +1,0 @@
-![](https://github.com/CMPUT301F21T40/Routines/blob/main/doc/Part%203/team%2040%20-%20Mock%20%20Up-3.png)
