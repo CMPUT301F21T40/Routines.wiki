@@ -12,7 +12,7 @@ As a doer, I want to view a given habit and its details.
 - [x] US 01.04.01. 
 As a doer, I want to edit the details of a habit of mine.
 
-- [ ] US 01.05.01 [updated]. 
+- [x] US 01.05.01 [updated]. 
 As a doer, I want to delete a habit of mine, and any corresponding habit events.
 
 - [x] US 01.06.01. 
@@ -24,7 +24,7 @@ As a doer, I want to see what habits I need to do today.
 - [x] US 01.08.01.  
 As a doer, I want to see a list of all my habits.
 
-- [ ] US 01.08.02 [new]. 
+- [x] US 01.08.02 [new]. 
 As a doer, I want to manually reorder habits on my list of habits.
 
 - [ ] US 01.09.01. 
@@ -44,7 +44,7 @@ As a doer, I want a habit event to have an optional photograph to record what ha
 - [ ] US 02.03.02 [new]. 
 As a doer, I want the photograph for a habit event to be taken with the camera within the app.
 
-- [ ] US 02.04.01. 
+- [x] US 02.04.01. 
 As a doer, I want to view a given habit event and all its available details.
 
 - [ ] US 02.05.01. 
@@ -78,4 +78,4 @@ As a doer, I want a habit event to have an optional location to record where it 
 As a doer, I want the location for a habit event to be specified using a map within the app, with the current phone position as the default location.
 
 # COMPLETE
-* 11/23
+* 12/23
