@@ -70,4 +70,4 @@
 * Updating Wiki (Lukas)
 
 ### How close are we to meeting our sprint goals
-* 100% as of nov 4th for stories, could be lacking in other places 
+* 100% as of nov tth for stories before deadline, could be lacking in other places 
