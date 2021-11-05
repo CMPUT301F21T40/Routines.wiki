@@ -28,7 +28,7 @@
 * US 01.02.01 - Habit Frequency (Yi)
 * US 01.03.01 - View Details (Zezhou)
 * Server Connectivity(Shanshan)
-* Add a welcome activity, signup activity, login activity, profile activity (Shanshan)
+* finished a welcome activity, signup activity, login activity, profile activity (Shanshan)
 * US 01.05.01 - Delete Habit (Temi) <in progress>
 * US 01.04.01 - Edit Habit (Issiah) <in progress> 
 
