@@ -47,7 +47,7 @@ As a doer, I want the photograph for a habit event to be taken with the camera w
 - [x] US 02.04.01. 
 As a doer, I want to view a given habit event and all its available details.
 
-- [ ] US 02.05.01. 
+- [x] US 02.05.01. 
 As a doer, I want to edit the details of a habit event of mine.
 
 - [ ] US 02.06.01. 
@@ -78,4 +78,4 @@ As a doer, I want a habit event to have an optional location to record where it 
 As a doer, I want the location for a habit event to be specified using a map within the app, with the current phone position as the default location.
 
 # COMPLETE
-* 12/23
+* 13/23
