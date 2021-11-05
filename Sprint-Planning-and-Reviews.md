@@ -11,9 +11,8 @@
 * US 01.03.01 - View Details (Zezhou)
 * US 01.04.01 - Edit Habit (Issiah)
 * US 01.05.01 - Delete Habit (Temi)
-* US 03.01.01 - Profile Activity (Shanshan)
-* US US 03.01.01 - Unique User (Shanshan)
-* Adding a welcome activity, signup activity, login activity (Shanshan)
+* US 03.01.01 - Unique User (Shanshan)
+* Adding a welcome activity, signup activity, login activity, profile activity (Shanshan)
 ### How close are we to meeting our sprint goals
 * We met the deadline for part 2
 
