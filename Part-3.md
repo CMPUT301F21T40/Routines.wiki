@@ -14,6 +14,7 @@
 * Habit on Firestore saving structure 
 * Habit frequency 
 * Date Picker 
+* Unit test for frequency
 * Unit test for event
 * Unit test for eventList
 * Tried to get Firestore emulator working (took a lot of time) 
