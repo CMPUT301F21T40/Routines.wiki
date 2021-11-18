@@ -35,5 +35,6 @@
 * [Work Distribution Part 3](https://github.com/CMPUT301F21T40/Routines/wiki/Part-3)
 ## Project Part 4 Deliverables
 * [Project Part 4 -- Final Checkpoint (Outline)](https://github.com/CMPUT301F21T40/Routines/wiki/Project-Part-4----Final-Checkpoint-(Outline))
+* [Weekly Sprints](https://github.com/CMPUT301F21T40/Routines/wiki/Weekly-Sprints-(Part-4))
 
 
