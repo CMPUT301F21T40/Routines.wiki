@@ -19,3 +19,4 @@
 * Adding functionality for just pressing add habit event once and having it log everything (Lukas)
 ### How close are we to meeting our sprint goals
 * There was no sprint for last week, we took reading break off. 
+* We met the deadline for project part 3
