@@ -4,6 +4,7 @@
 ### Roadblocks
 * No roadblocks other then creating the Java Docs, but the TA said they will make it. 
 ### What did you do last week
+* We finalized all the work for part 3
 * US 02.02.01. (Zezhou) (Still in progress)
 ### What are you doing for the next week
 * US 05.01.01 (Shanshan)
