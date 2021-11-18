@@ -1,0 +1,19 @@
+# Sprint 1
+### Members present
+* Everyone
+### Roadblocks
+* No roadblocks other then creating the Java Docs, but the TA said they will make it. 
+### What did you do last week
+* US 02.02.01. (Zezhou) (Still in progress)
+### What are you doing for the next week
+* US 05.01.01 (Shanshan)
+* US 05.02.01 (Shanshan)
+* US 02.06.01 (Zezhou)
+* US 01.09.01 (Zezhou)
+* US 06.01.01 (Yi)
+* US 06.01.02 (Yi)
+* US 05.03.01 (Isaiah)
+* Reworking UI for all the activities past login screen (Lukas)
+* Double checking variable/class names for consistency (Lukas)
+### How close are we to meeting our sprint goals
+* There was no sprint for last week, we took reading break off. 
