@@ -16,5 +16,6 @@
 * US 05.03.01 (Isaiah)
 * Reworking UI for all the activities past login screen (Lukas)
 * Double checking variable/class names for consistency (Lukas)
+* Adding functionality for just pressing add habit event once and having it log everything (Lukas)
 ### How close are we to meeting our sprint goals
 * There was no sprint for last week, we took reading break off. 
