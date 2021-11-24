@@ -22,3 +22,14 @@
 ### How close are we to meeting our sprint goals
 * There was no sprint for last week, we took reading break off. 
 * We met the deadline for project part 3
+
+# Sprint 2
+### Members present
+* Everyone
+### Roadblocks
+
+### What did you do last week
+
+### What are you doing for the next week
+
+### How close are we to meeting our sprint goals
