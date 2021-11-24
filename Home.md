@@ -38,5 +38,6 @@
 * [Weekly Sprints](https://github.com/CMPUT301F21T40/Routines/wiki/Weekly-Sprints-(Part-4))
 * [Feedback Addressed](https://github.com/CMPUT301F21T40/Routines/wiki/Feedback-Addressed)
 * [Product Backlog](https://github.com/CMPUT301F21T40/Routines/projects/1) 
+* [Work Distribution Part 4](https://github.com/CMPUT301F21T40/Routines/wiki/Work-Distribution-Part-4)
 
 
