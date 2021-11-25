@@ -27,9 +27,19 @@
 ### Members present
 * Everyone
 ### Roadblocks
-
+* Progress bar updating (Zezhou) 
+* Adding the ability to follow (Issiah waiting on Shanshan) 
 ### What did you do last week
-
+* Work on viewing other users habits (Issiah)
+* Get location (Yi)
+* Get Location from map (Yi)
+* Finish delete habit event (Zezhou)
+* Get percentage of habits completed (Zezhou) 
+* Github CLI (Lukas) 
+* UI on home page (Lukas)
+* Product Backlog (Lukas)
+* Progress bar (Lukas)
 ### What are you doing for the next week
-
+* Brainstorming new ideas to add (Issiah)
+* Make it so you cannot add habit events not on the days they occur 
 ### How close are we to meeting our sprint goals
