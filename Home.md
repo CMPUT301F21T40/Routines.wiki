@@ -40,6 +40,6 @@
 * [Work Distribution Part 4](https://github.com/CMPUT301F21T40/Routines/wiki/Work-Distribution-Part-4)
 * [Progress](https://github.com/CMPUT301F21T40/Routines/wiki/STORIES-COMPLETE)
 * [UML Diagram](https://github.com/CMPUT301F21T40/Routines/wiki/UML-(Part-4))
-* [User Interface Mockups and Storyboard Sequences [UPDATED]](https://github.com/CMPUT301F21T40/Routines/wiki/User-Interface-Mockups-and-Storyboard-Sequences-(Part-3))
+* [User Interface Mockups and Storyboard Sequences [UPDATED]](https://github.com/CMPUT301F21T40/Routines/wiki/Storyboard-and-UI-Mockup)
 * [Extra Things ](https://github.com/CMPUT301F21T40/Routines/wiki/Extras)
 
