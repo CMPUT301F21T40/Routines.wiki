@@ -1,7 +1,6 @@
 # Welcome to the Routines wiki!
 
 ## Team Members
-> Temiloluwa Osinjolu: osinjolu   
 > Yi Yang: yyang13   
 > Shanshan Wei: swei3   
 > Lukas Waschuk: lwaschuk   
