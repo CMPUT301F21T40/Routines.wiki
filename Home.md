@@ -39,5 +39,6 @@
 * [Feedback Addressed](https://github.com/CMPUT301F21T40/Routines/wiki/Feedback-Addressed)
 * [Product Backlog](https://github.com/CMPUT301F21T40/Routines/projects/1) 
 * [Work Distribution Part 4](https://github.com/CMPUT301F21T40/Routines/wiki/Work-Distribution-Part-4)
+* [Progress](https://github.com/CMPUT301F21T40/Routines/wiki/STORIES-COMPLETE)
 
 
