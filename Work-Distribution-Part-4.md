@@ -19,6 +19,8 @@
 ## Zezhou 
 * Updated search to make it look for similar match's 
 * Completed calculation of progress for a habit event 
+* Delete Habit Event 
+* Constraints on when you can add a habit event 
 
 ## Shanshan 
 * Storyboard and UI Mockup
