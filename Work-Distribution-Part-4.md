@@ -12,8 +12,8 @@
 
 ## Yi 
 * UML
-* Get current location for a habit activity 
-* Get location from map for habit activity (including addresses)
+* Get current location for a event activity 
+* Get location from map for event activity (including addresses)
 
 
 ## Zezhou 
