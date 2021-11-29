@@ -41,5 +41,5 @@
 * [Progress](https://github.com/CMPUT301F21T40/Routines/wiki/STORIES-COMPLETE)
 * [UML Diagram](https://github.com/CMPUT301F21T40/Routines/wiki/Object-Oriented-Design-(UML-Diagram))
 * [User Interface Mockups and Storyboard Sequences [UPDATED]](https://github.com/CMPUT301F21T40/Routines/wiki/User-Interface-Mockups-and-Storyboard-Sequences-(Part-3))
-
+* [Extra Things ](https://github.com/CMPUT301F21T40/Routines/wiki/Extras)
 
