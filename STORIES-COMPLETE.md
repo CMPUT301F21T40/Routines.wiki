@@ -27,21 +27,21 @@ As a doer, I want to see a list of all my habits.
 - [x] US 01.08.02 [new]. 
 As a doer, I want to manually reorder habits on my list of habits.
 
-- [ ] US 01.09.01. 
+- [x] US 01.09.01. 
 As a doer, I want for each habit on the list, a visual indicator to show how closely I am following its plan over time.
 
 ## Habit Events. 
 
-- [ ] US 02.01.01. 
+- [x] US 02.01.01. 
 As a doer, I want to denote a habit event when I have done a habit as planned.
 
 - [x] US 02.02.01. 
 As a doer, I want a habit event to have an optional comment of up to 20 characters.
 
-- [ ] US 02.03.01. 
+- [x] US 02.03.01. 
 As a doer, I want a habit event to have an optional photograph to record what happened.
 
-- [ ] US 02.03.02 [new]. 
+- [x] US 02.03.02 [new]. 
 As a doer, I want the photograph for a habit event to be taken with the camera within the app.
 
 - [x] US 02.04.01. 
@@ -50,7 +50,7 @@ As a doer, I want to view a given habit event and all its available details.
 - [x] US 02.05.01. 
 As a doer, I want to edit the details of a habit event of mine.
 
-- [ ] US 02.06.01. 
+- [x] US 02.06.01. 
 As a doer, I want to delete a habit event of mine.
 
 ## Profile. 
@@ -60,22 +60,22 @@ As a doer, I want to be uniquely identifiable in the system.
 
 ## Habit Following and Sharing
 
-- [ ] US 05.01.01 [updated]. 
+- [x] US 05.01.01 [updated]. 
 As a doer, I want to ask another doer to follow all their public habits.
 
-- [ ] US 05.02.01 [updated]
+- [x] US 05.02.01 [updated]
 As a doer, I want to grant or deny another doer permission to follow all my public habits.
 
-- [ ] US 05.03.01 [updated]
+- [x] US 05.03.01 [updated]
 As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow.
 
 ## Geolocation and Maps. 
 
-- [ ] US 06.01.01 [updated]. 
+- [x] US 06.01.01 [updated]. 
 As a doer, I want a habit event to have an optional location to record where it happened.
 
-- [ ] US 06.01.02 [new]. 
+- [x] US 06.01.02 [new]. 
 As a doer, I want the location for a habit event to be specified using a map within the app, with the current phone position as the default location.
 
 # COMPLETE
-* 13/23
+* 23/23
