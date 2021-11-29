@@ -25,7 +25,11 @@
 ## Shanshan 
 * Storyboard and UI Mockup
 * Created activities to show all users you are following / following you 
-
+* Created framework for adding / following a user
+* Added photo from gallery to habit event 
+* Added photo from camera to habit event 
+* Edit event image 
+* Allow users to see details of follow request information 
 
 
 ## Issiah
