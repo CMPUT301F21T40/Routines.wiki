@@ -43,3 +43,6 @@
 * Brainstorming new ideas to add (Issiah)
 * Make it so you cannot add habit events not on the days they occur 
 ### How close are we to meeting our sprint goals
+* 90%
+# Sprint 3 
+This is the presentation week and there is no scrum meeting.
